@@ -34,10 +34,10 @@ From the extracted Interception folder take library\x64\interceptiondll and put 
 
 # Get PadSplitter
 
-### **Option A download a release: **
+### Option A download a release:
 Download the zip from the Releases page extract it and put interceptiondll next to PadSplitterexe
 
-### **Option B build it yourself: **
+### Option B build it yourself:
 Install the NET 8 SDK not just the runtime https://dotnet.microsoft.com/download/dotnet/80
 Open a new Command Prompt in the project folder and run this as a single line dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 The exe is in bin\Release\net80-windows\win-x64\publish\ Put interceptiondll in that same folder
